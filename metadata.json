@@ -1,0 +1,6 @@
+{
+  "name": "ShiftNotes",
+  "description": "Capture First, Input Later - Digital notebook for Stock Production Operators",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

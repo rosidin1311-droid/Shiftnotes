@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-lime: #c6ff34;
+  --color-brand-carbon: #171717;
+  --color-brand-carbon-light: #232323;
+}
